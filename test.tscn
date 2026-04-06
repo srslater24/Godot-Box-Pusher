@@ -1,0 +1,173 @@
+[gd_scene format=4 uid="uid://b6vf1aji6dy38"]
+
+[ext_resource type="Texture2D" uid="uid://ruxgbd5hspoh" path="res://Grid.png" id="1_6uqi0"]
+[ext_resource type="Script" uid="uid://dgemna2cprj7k" path="res://player.gd" id="2_6uqi0"]
+[ext_resource type="Texture2D" uid="uid://5cicflw4pgf2" path="res://Guy.png" id="3_6uqi0"]
+[ext_resource type="Texture2D" uid="uid://cwl4adowsxy8i" path="res://GridWalls.png" id="4_ppyta"]
+[ext_resource type="Script" uid="uid://ck2iei7ibjydw" path="res://box.gd" id="5_g14j6"]
+[ext_resource type="Texture2D" uid="uid://ddgae0u7kejcq" path="res://Box.png" id="5_ykrsh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ppyta"]
+size = Vector2(32, 32)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g14j6"]
+texture = ExtResource("4_ppyta")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+16:0/0 = 0
+17:0/0 = 0
+18:0/0 = 0
+19:0/0 = 0
+20:0/0 = 0
+21:0/0 = 0
+22:0/0 = 0
+23:0/0 = 0
+24:0/0 = 0
+25:0/0 = 0
+26:0/0 = 0
+27:0/0 = 0
+28:0/0 = 0
+29:0/0 = 0
+30:0/0 = 0
+31:0/0 = 0
+32:0/0 = 0
+33:0/0 = 0
+34:0/0 = 0
+35:0/0 = 0
+0:1/0 = 0
+35:1/0 = 0
+0:2/0 = 0
+35:2/0 = 0
+0:3/0 = 0
+35:3/0 = 0
+0:4/0 = 0
+35:4/0 = 0
+0:5/0 = 0
+35:5/0 = 0
+0:6/0 = 0
+35:6/0 = 0
+0:7/0 = 0
+35:7/0 = 0
+0:8/0 = 0
+35:8/0 = 0
+0:9/0 = 0
+35:9/0 = 0
+0:10/0 = 0
+35:10/0 = 0
+0:11/0 = 0
+35:11/0 = 0
+0:12/0 = 0
+35:12/0 = 0
+0:13/0 = 0
+35:13/0 = 0
+0:14/0 = 0
+35:14/0 = 0
+0:15/0 = 0
+35:15/0 = 0
+0:16/0 = 0
+35:16/0 = 0
+0:17/0 = 0
+35:17/0 = 0
+0:18/0 = 0
+35:18/0 = 0
+0:19/0 = 0
+1:19/0 = 0
+2:19/0 = 0
+3:19/0 = 0
+4:19/0 = 0
+5:19/0 = 0
+6:19/0 = 0
+7:19/0 = 0
+8:19/0 = 0
+9:19/0 = 0
+10:19/0 = 0
+11:19/0 = 0
+12:19/0 = 0
+13:19/0 = 0
+14:19/0 = 0
+15:19/0 = 0
+16:19/0 = 0
+17:19/0 = 0
+18:19/0 = 0
+19:19/0 = 0
+20:19/0 = 0
+21:19/0 = 0
+22:19/0 = 0
+23:19/0 = 0
+24:19/0 = 0
+25:19/0 = 0
+26:19/0 = 0
+27:19/0 = 0
+28:19/0 = 0
+29:19/0 = 0
+30:19/0 = 0
+31:19/0 = 0
+32:19/0 = 0
+33:19/0 = 0
+34:19/0 = 0
+35:19/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_vbegm"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
+sources/3 = SubResource("TileSetAtlasSource_g14j6")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g14j6"]
+size = Vector2(32, 32)
+
+[node name="Test" type="Node2D" unique_id=30482338]
+
+[node name="bg" type="Sprite2D" parent="." unique_id=1857938149]
+z_index = -4096
+position = Vector2(576, 324)
+texture = ExtResource("1_6uqi0")
+
+[node name="player" type="CharacterBody2D" parent="." unique_id=15786527]
+position = Vector2(496, 272)
+script = ExtResource("2_6uqi0")
+
+[node name="plrSprite" type="Sprite2D" parent="player" unique_id=2098418303]
+position = Vector2(-5.4836273e-06, -1.04904175e-05)
+scale = Vector2(0.32000017, 0.31999978)
+texture = ExtResource("3_6uqi0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player" unique_id=185048544]
+shape = SubResource("RectangleShape2D_ppyta")
+
+[node name="RayCast2D" type="RayCast2D" parent="player" unique_id=651869682]
+target_position = Vector2(0, 32)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=2038618064]
+tile_map_data = PackedByteArray("AAAAAAAAAwAAAAAAAAABAAAAAwAAAAAAAAACAAAAAwAAAAAAAAADAAAAAwAAAAAAAAAEAAAAAwAAAAAAAAAFAAAAAwAAAAAAAAAGAAAAAwAAAAAAAAAHAAAAAwAAAAAAAAAIAAAAAwAAAAAAAAAJAAAAAwAAAAAAAAAKAAAAAwAAAAAAAAALAAAAAwAAAAAAAAAMAAAAAwAAAAAAAAANAAAAAwAAAAAAAAAOAAAAAwAAAAAAAAAPAAAAAwAAAAAAAAAQAAAAAwAAAAAAAAARAAAAAwAAAAAAAAASAAAAAwAAAAAAAAATAAAAAwAAAAAAAAAUAAAAAwAAAAAAAAAVAAAAAwAAAAAAAAAWAAAAAwAAAAAAAAAXAAAAAwAAAAAAAAAYAAAAAwAAAAAAAAAZAAAAAwAAAAAAAAAaAAAAAwAAAAAAAAAbAAAAAwAAAAAAAAAcAAAAAwAAAAAAAAAdAAAAAwAAAAAAAAAeAAAAAwAAAAAAAAAfAAAAAwAAAAAAAAAgAAAAAwAAAAAAAAAhAAAAAwAAAAAAAAAiAAAAAwAAAAAAAAAjAAAAAwAAAAAAAAAjAAEAAwAAAAAAAAAjAAIAAwAAAAAAAAAjAAMAAwAAAAAAAAAjAAQAAwAAAAAAAAAjAAUAAwAAAAAAAAAjAAYAAwAAAAAAAAAjAAcAAwAAAAAAAAAjAAgAAwAAAAAAAAAjAAkAAwAAAAAAAAAjAAoAAwAAAAAAAAAjAAsAAwAAAAAAAAAjAAwAAwAAAAAAAAAjAA0AAwAAAAAAAAAjAA4AAwAAAAAAAAAjAA8AAwAAAAAAAAAjABAAAwAAAAAAAAAjABEAAwAAAAAAAAAjABIAAwAAAAAAAAAAAAEAAwAAAAAAAAAAAAIAAwAAAAAAAAAAAAMAAwAAAAAAAAAAAAQAAwAAAAAAAAAAAAUAAwAAAAAAAAAAAAYAAwAAAAAAAAAAAAcAAwAAAAAAAAAAAAgAAwAAAAAAAAAAAAkAAwAAAAAAAAAAAAoAAwAAAAAAAAAAAAsAAwAAAAAAAAAAAAwAAwAAAAAAAAAAAA0AAwAAAAAAAAAAAA4AAwAAAAAAAAAAAA8AAwAAAAAAAAAAABAAAwAAAAAAAAAAABEAAwAAAAAAAAAAABIAAwAAAAAAAAAAABMAAwAAAAAAAAABABMAAwAAAAAAAAACABMAAwAAAAAAAAADABMAAwAAAAAAAAAEABMAAwAAAAAAAAAFABMAAwAAAAAAAAAGABMAAwAAAAAAAAAHABMAAwAAAAAAAAAIABMAAwAAAAAAAAAJABMAAwAAAAAAAAAKABMAAwAAAAAAAAALABMAAwAAAAAAAAAMABMAAwAAAAAAAAANABMAAwAAAAAAAAAOABMAAwAAAAAAAAAPABMAAwAAAAAAAAAQABMAAwAAAAAAAAARABMAAwAAAAAAAAASABMAAwAAAAAAAAATABMAAwAAAAAAAAAUABMAAwAAAAAAAAAVABMAAwAAAAAAAAAWABMAAwAAAAAAAAAXABMAAwAAAAAAAAAYABMAAwAAAAAAAAAZABMAAwAAAAAAAAAaABMAAwAAAAAAAAAbABMAAwAAAAAAAAAcABMAAwAAAAAAAAAdABMAAwAAAAAAAAAeABMAAwAAAAAAAAAfABMAAwAAAAAAAAAgABMAAwAAAAAAAAAhABMAAwAAAAAAAAAiABMAAwAAAAAAAAAjABMAAwAAAAAAAAAjABQAAwAAAAAAAAAiABQAAwAAAAAAAAAhABQAAwAAAAAAAAAgABQAAwAAAAAAAAAfABQAAwAAAAAAAAAeABQAAwAAAAAAAAAdABQAAwAAAAAAAAAcABQAAwAAAAAAAAAbABQAAwAAAAAAAAAaABQAAwAAAAAAAAAZABQAAwAAAAAAAAAYABQAAwAAAAAAAAAXABQAAwAAAAAAAAAWABQAAwAAAAAAAAAVABQAAwAAAAAAAAAUABQAAwAAAAAAAAATABQAAwAAAAAAAAASABQAAwAAAAAAAAARABQAAwAAAAAAAAAQABQAAwAAAAAAAAAPABQAAwAAAAAAAAAOABQAAwAAAAAAAAANABQAAwAAAAAAAAAMABQAAwAAAAAAAAALABQAAwAAAAAAAAAKABQAAwAAAAAAAAAJABQAAwAAAAAAAAAIABQAAwAAAAAAAAAHABQAAwAAAAAAAAAGABQAAwAAAAAAAAAFABQAAwAAAAAAAAAEABQAAwAAAAAAAAADABQAAwAAAAAAAAACABQAAwAAAAAAAAABABQAAwAAAAAAAAAAABQAAwAAAAAAAAA=")
+tile_set = SubResource("TileSet_vbegm")
+physics_quadrant_size = 32
+
+[node name="box" type="CharacterBody2D" parent="." unique_id=601923471 groups=["box"]]
+position = Vector2(656, 368)
+script = ExtResource("5_g14j6")
+
+[node name="boxSprite" type="Sprite2D" parent="box" unique_id=140658582]
+scale = Vector2(0.32000092, 0.32000092)
+texture = ExtResource("5_ykrsh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box" unique_id=1652994338]
+shape = SubResource("RectangleShape2D_g14j6")
+
+[node name="RayCast2D" type="RayCast2D" parent="box" unique_id=1491168965]
+target_position = Vector2(0, 32)
